@@ -1,6 +1,6 @@
 # Hamnawa ears v4, Core ML
 
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97_Hugging_Face-weights-ffcc4d?style=flat)](https://huggingface.co/ahmadawais/hamnawa-ears-urdu-v4-coreml) [![GitHub](https://img.shields.io/badge/GitHub-docs-181717?style=flat&logo=github)](https://github.com/ahmadawais/hamnawa-ears-urdu-v4-coreml) [![License](https://img.shields.io/badge/license-CC_BY--SA_4.0-ef9421?style=flat)](https://creativecommons.org/licenses/by-sa/4.0/) [![Core ML](https://img.shields.io/badge/Core_ML-fp16-0a84ff?style=flat&logo=apple)](https://developer.apple.com/documentation/coreml) [![Apple Silicon](https://img.shields.io/badge/Apple_Silicon-GPU_%2B_Neural_Engine-555555?style=flat&logo=apple)](#speed) [![macOS](https://img.shields.io/badge/macOS-13%2B-555555?style=flat)](#use-it-in-swift) [![Base](https://img.shields.io/badge/base-whisper--large--v3--turbo-412991?style=flat)](https://huggingface.co/Hami23/hamnawa-ears-urdu-v4)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-weights-ffcc4d?style=flat-square)](https://huggingface.co/ahmadawais/hamnawa-ears-urdu-v4-coreml) [![License](https://img.shields.io/badge/CC_BY--SA-4.0-ef9421?style=flat-square)](https://creativecommons.org/licenses/by-sa/4.0/) [![Core ML](https://img.shields.io/badge/Core_ML-fp16-0a84ff?style=flat-square)](#use-it-in-swift) [![macOS](https://img.shields.io/badge/macOS-13%2B-555?style=flat-square)](#speed)
 
 Urdu and English speech to text, on your Mac, at 4× real time. A Core ML conversion of
 [Hamnawa ears v4](https://huggingface.co/Hami23/hamnawa-ears-urdu-v4), a Whisper large-v3-turbo fine-tuned for
@@ -26,7 +26,8 @@ PyTorch model.
 
 300 clips from the [UrduSpeech](https://huggingface.co/datasets/ASLP-lab/UrduSpeech) benchmark, short split:
 140 mixed Urdu and English, 90 Pakistani-accented English, 70 plain Urdu. Word error rate, lower is better.
-Our own run, December 2026.
+Our own run, December 2026. UrduSpeech was in Hamnawa's training data (other sentences and speakers), so these
+numbers are in-domain.
 
 | | Mixed | Pakistani English | Plain Urdu | Stuck repeating |
 |---|---|---|---|---|
@@ -170,18 +171,18 @@ Hammad Ahmad and share changes under the same license.
 ## Cite
 
 ```bibtex
-@misc{ahmad2026hamnawa,
-  title        = {Hamnawa ears v4: Whisper large-v3-turbo fine-tuned for Pakistani Urdu and English},
-  author       = {Ahmad, Hammad},
-  year         = {2026},
-  howpublished = {\url{https://huggingface.co/Hami23/hamnawa-ears-urdu-v4}}
+@misc{hamnawa_ears_v4,
+  title  = {Hamnawa Ears v4: Pakistani Urdu Whisper-turbo that stays silent on non-speech},
+  author = {Hammad Ahmad},
+  year   = {2026},
+  url    = {https://huggingface.co/Hami23/hamnawa-ears-urdu-v4}
 }
 
-@misc{awais2026hamnawacoreml,
-  title        = {Hamnawa ears v4, Core ML},
-  author       = {Awais, Ahmad},
-  year         = {2026},
-  howpublished = {\url{https://huggingface.co/ahmadawais/hamnawa-ears-urdu-v4-coreml}}
+@misc{hamnawa_ears_v4_coreml,
+  title  = {Hamnawa Ears v4, Core ML: Urdu and English speech recognition on Apple Silicon},
+  author = {Ahmad Awais},
+  year   = {2026},
+  url    = {https://huggingface.co/ahmadawais/hamnawa-ears-urdu-v4-coreml}
 }
 
 @misc{radford2022whisper,
